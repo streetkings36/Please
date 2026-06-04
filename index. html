@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="STREET KINGS MD - WhatsApp Bot Platform with 100+ APIs, Coin System & Premium Plans">
+  <meta name="theme-color" content="#020408">
+  <title>STREET KINGS OFC — All in one Platform</title>
+
+  <!-- Icons & Manifest -->
+  <link rel="canonical" href="https://streetking-eta.vercel.app/">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/xiy0uc.jpg">
+  <link rel="manifest" href="https://streetking-eta.vercel.app/manifest.json">
+  <link rel="apple-touch-icon" href="https://sulaofc.store/logo192.png">
+
+  <!-- Styles -->
+  <style>
+    body {
+      margin: 0;
+      background: #020408;
+      color: cyan;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .splash {
+      text-align: center;
+    }
+    .loader {
+      border: 4px solid #0f172a;
+      border-top: 4px solid cyan;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      margin: 20px auto;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- Scripts -->
+  <script defer src="js/main.a38077f0.js"></script>
+</head>
+<body>
+  <noscript>You need to enable JavaScript to run this app.</noscript>
+  
+  <!-- Fallback Splash -->
+  <div class="splash">
+    <h1>🚀 STREET KINGS PLATFORM</h1>
+    <div class="loader"></div>
+    <p>Loading... please wait</p>
+  </div>
+
+  <!-- React Root -->
+  <div id="root"></div>
+</body>
+</html>
